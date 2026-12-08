@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | KRITI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap');
+
+        :root {
+            --terracotta: #C85A3A;
+            --terracotta-light: #E07A5F;
+            --terracotta-dark: #A0452A;
+            --earth-brown: #8B6F47;
+            --warm-orange: #F4A261;
+            --sage-green: #6B8E5A;
+            --sage-light: #8FB87A;
+            --cream: #F5E6D3;
+            --warm-beige: #E8D5C4;
+            --dark-brown: #5D4E37;
+        }
+
+        .stat-card {
+            background: linear-gradient(145deg, #ffffff 0%, #FEF9F3 100%);
+            border: 2px solid var(--warm-beige);
+            box-shadow: 0 8px 30px rgba(139, 111, 71, 0.15);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(139, 111, 71, 0.25);
+            border-color: var(--terracotta);
+        }
+
+        .stat-icon {
+            background: linear-gradient(135deg, var(--terracotta) 0%, var(--terracotta-light) 100%);
+            color: white;
+        }
+
+        .entry-card {
+            background: linear-gradient(145deg, #ffffff 0%, #FEF9F3 100%);
+            border: 2px solid var(--warm-beige);
+            box-shadow: 0 4px 15px rgba(139, 111, 71, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .entry-card:hover {
+            box-shadow: 0 8px 25px rgba(139, 111, 71, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .btn-danger {
+            background: linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-danger:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(220, 38, 38, 0.4);
+        }
+
+        .btn-edit {
+            background: linear-gradient(135deg, var(--sage-green) 0%, var(--sage-light) 100%);
+            transition: all 0.3s ease;
+        }
+
+        .btn-edit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(107, 142, 90, 0.4);
+        }
+
+        .form-input {
+            border: 2px solid var(--warm-beige);
+            transition: all 0.3s ease;
+        }
+
+        .form-input:focus {
+            border-color: var(--terracotta);
+            box-shadow: 0 0 0 3px rgba(200, 90, 58, 0.1);
+            outline: none;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+        }
+
+        .modal.show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-br from-cream to-warm-beige min-h-screen">
+    <!-- Navigation -->
+    <nav class="nav-rural sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="index.html"
+                        class="text-2xl font-bold text-dark-brown font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta mr-2"></i>
+                        <span class="text-terracotta">KRITI</span>
+                        <span class="text-earth-brown ml-1">Center</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="index.html" class="text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                        <a href="about.html" class="text-dark-brown hover:text-terracotta transition-colors">About</a>
+                        <a href="program-head.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                        <a href="initiatives.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                        <a href="contact.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                        <a href="dashboard.html"
+                            class="text-terracotta font-semibold border-b-2 border-terracotta pb-1">Dashboard</a>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-dark-brown hover:text-terracotta transition-colors p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation Menu -->
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-4 space-y-1 bg-white border-t-2 border-warm-beige">
+                    <a href="index.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                    <a href="about.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">About</a>
+                    <a href="program-head.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                    <a href="initiatives.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                    <a href="contact.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                    <a href="dashboard.html" class="block px-3 py-2 text-terracotta font-semibold">Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Dashboard Header -->
+    <section class="py-12 bg-gradient-to-r from-terracotta/10 via-warm-orange/10 to-sage-green/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl font-bold text-dark-brown mb-4 font-['Playfair_Display']">
+                    <i class="fas fa-chart-line text-terracotta mr-3"></i>Our Impact
+                </h1>
+                <p class="text-xl text-dark-brown">KRITI's impact on rural communities</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Cards -->
+    <section class="py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-6 mb-12">
+                <!-- Total People Helped -->
+                <div class="stat-card rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-16 h-16 rounded-xl flex items-center justify-center stat-icon">
+                            <i class="fas fa-users text-white text-2xl"></i>
+                        </div>
+                        <span class="text-3xl font-bold text-terracotta" id="totalPeople">0</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark-brown mb-1">Total People Helped</h3>
+                    <p class="text-sm text-gray-600">Beneficiaries supported</p>
+                </div>
+
+                <!-- Total Funding -->
+                <div class="stat-card rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-16 h-16 rounded-xl flex items-center justify-center stat-icon">
+                            <i class="fas fa-rupee-sign text-white text-2xl"></i>
+                        </div>
+                        <span class="text-3xl font-bold text-terracotta" id="totalFunding">₹0</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark-brown mb-1">Total Funding</h3>
+                    <p class="text-sm text-gray-600">Amount funded</p>
+                </div>
+
+                <!-- Average per Person -->
+                <div class="stat-card rounded-2xl p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <div class="w-16 h-16 rounded-xl flex items-center justify-center stat-icon">
+                            <i class="fas fa-calculator text-white text-2xl"></i>
+                        </div>
+                        <span class="text-3xl font-bold text-terracotta" id="avgPerPerson">₹0</span>
+                    </div>
+                    <h3 class="text-lg font-semibold text-dark-brown mb-1">Average per Person</h3>
+                    <p class="text-sm text-gray-600">Funding per beneficiary</p>
+                </div>
+            </div>
+
+            <!-- Recent Initiatives -->
+            <div class="stat-card rounded-2xl p-8">
+                <h2 class="text-2xl font-bold text-dark-brown font-['Playfair_Display'] flex items-center mb-6">
+                    <i class="fas fa-list text-terracotta mr-3"></i>Recent Initiatives
+                </h2>
+                <div id="entriesList" class="space-y-4">
+                    <!-- Entries will be dynamically inserted here -->
+                    <div class="text-center py-12 text-gray-500" id="emptyState">
+                        <i class="fas fa-inbox text-5xl mb-4"></i>
+                        <p class="text-lg">No initiatives recorded yet.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer-rural text-white py-16 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-10">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta-light mr-2"></i>
+                        KRITI Center
+                    </h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Kakatiya Center for Rural Innovations, Technology & Impact – Empowering communities through
+                        innovation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Home</a></li>
+                        <li><a href="about.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">About</a></li>
+                        <li><a href="program-head.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Program Head</a>
+                        </li>
+                        <li><a href="initiatives.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Initiatives</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Contact</a></li>
+                        <li><a href="dashboard.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Contact</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-university mr-2 text-terracotta-light"></i>Kakatiya University</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-terracotta-light"></i>Warangal, Telangana</li>
+                        <li><i class="fas fa-globe mr-2 text-terracotta-light"></i>India</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" target="_blank" rel="noopener"
+                            class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener"
+                            class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener"
+                            class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-facebook text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 KRITI - Kakatiya Center for Rural Innovations, Technology & Impact. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="api.js"></script>
+    <script src="script.js"></script>
+    <script src="public-dashboard.js"></script>
+</body>
+
+</html>

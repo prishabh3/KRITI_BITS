@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Program Head Position | KRITI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-cream to-warm-beige">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <!-- Navigation -->
+    <nav class="nav-rural sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-dark-brown font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta mr-2"></i>
+                        <span class="text-terracotta">KRITI</span>
+                        <span class="text-earth-brown ml-1">Center</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="index.html" class="text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                        <a href="about.html" class="text-dark-brown hover:text-terracotta transition-colors">About</a>
+                        <a href="program-head.html" class="text-terracotta font-semibold border-b-2 border-terracotta pb-1">Program Head</a>
+                        <a href="initiatives.html" class="text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                        <a href="contact.html" class="text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                        <a href="dashboard.html" class="text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-dark-brown hover:text-terracotta transition-colors p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-4 space-y-1 bg-white border-t-2 border-warm-beige">
+                    <a href="index.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                    <a href="about.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">About</a>
+                    <a href="program-head.html" class="block px-3 py-2 text-terracotta font-semibold">Program Head</a>
+                    <a href="initiatives.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                    <a href="contact.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                    <a href="dashboard.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-24 md:pt-40 md:pb-32 relative">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="w-24 h-24 bg-white/20 backdrop-blur-sm rounded-full flex items-center justify-center mx-auto mb-8 pulse-animation">
+                <i class="fas fa-briefcase text-white text-5xl"></i>
+            </div>
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-['Playfair_Display'] leading-tight fade-in">
+                Program Head Position
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed opacity-90 max-w-4xl mx-auto fade-in">
+                Lead high-impact initiatives that empower students, faculty, and alumni to innovate for rural and underserved communities.
+            </p>
+        </div>
+    </section>
+
+    <!-- Job Description Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="card-rural rounded-3xl p-8 md:p-12 mb-8 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold section-title mb-6 font-['Playfair_Display']">Position Overview</h2>
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    <strong>KRITI – Kakatiya Center for Rural Innovations, Technology & Impact</strong> is looking for a dynamic Program Head to lead high-impact initiatives that empower students, faculty, and alumni to innovate for rural and underserved communities.
+                </p>
+                <p class="text-lg text-gray-700 mb-8 leading-relaxed">
+                    This is an exciting opportunity to shape the future of rural innovation and create meaningful impact through technology and collaborative initiatives. The Program Head will be responsible for developing, managing, and scaling programs that connect academic excellence with real-world community needs.
+                </p>
+            </div>
+
+            <!-- Key Responsibilities -->
+            <div class="card-rural rounded-3xl p-8 md:p-12 mb-8 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold section-title mb-6 font-['Playfair_Display']">Key Responsibilities</h2>
+                <div class="space-y-4">
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Program Development</h4>
+                            <p class="text-gray-700">Design and implement innovative programs that engage students, faculty, and alumni in rural innovation projects.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Stakeholder Engagement</h4>
+                            <p class="text-gray-700">Build and maintain relationships with students, faculty, alumni, community partners, and funding organizations.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Project Management</h4>
+                            <p class="text-gray-700">Oversee multiple projects simultaneously, ensuring timely delivery and high-quality outcomes.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Impact Measurement</h4>
+                            <p class="text-gray-700">Develop metrics and evaluation frameworks to measure and communicate program impact.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Team Leadership</h4>
+                            <p class="text-gray-700">Lead and mentor a team of coordinators, interns, and volunteers working on various initiatives.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-gray-50 rounded-xl">
+                        <i class="fas fa-check-circle text-primary text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Strategic Planning</h4>
+                            <p class="text-gray-700">Contribute to the center's strategic vision and long-term growth plans.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Qualifications -->
+            <div class="card-rural rounded-3xl p-8 md:p-12 mb-8 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold section-title mb-6 font-['Playfair_Display']">Qualifications & Requirements</h2>
+                <div class="space-y-4">
+                    <div class="requirement-item flex items-start p-4 bg-cream rounded-xl border border-warm-beige">
+                        <i class="fas fa-graduation-cap text-terracotta text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Education</h4>
+                            <p class="text-gray-700">Master's degree or higher in a relevant field (Engineering, Social Sciences, Management, or related disciplines).</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-cream rounded-xl border border-warm-beige">
+                        <i class="fas fa-briefcase text-terracotta text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Experience</h4>
+                            <p class="text-gray-700">Minimum 5-7 years of experience in program management, social impact, innovation, or related fields. Experience in rural development or community engagement is highly desirable.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-cream rounded-xl border border-warm-beige">
+                        <i class="fas fa-users text-terracotta text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Leadership Skills</h4>
+                            <p class="text-gray-700">Proven ability to lead teams, manage stakeholders, and drive results in a collaborative environment.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-cream rounded-xl border border-warm-beige">
+                        <i class="fas fa-lightbulb text-terracotta text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Innovation Mindset</h4>
+                            <p class="text-gray-700">Strong passion for innovation, technology, and social impact. Ability to think creatively and solve complex problems.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="requirement-item flex items-start p-4 bg-cream rounded-xl border border-warm-beige">
+                        <i class="fas fa-comments text-terracotta text-xl mr-4 mt-1"></i>
+                        <div>
+                            <h4 class="font-semibold text-gray-900 mb-1">Communication</h4>
+                            <p class="text-gray-700">Excellent written and verbal communication skills. Ability to engage with diverse stakeholders including students, faculty, alumni, and community members.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What We Offer -->
+            <div class="card-rural rounded-3xl p-8 md:p-12 mb-8 bg-gradient-to-br from-cream to-warm-beige border-4 border-terracotta/30 fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold section-title mb-6 font-['Playfair_Display']">What We Offer</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-warm-beige">
+                        <i class="fas fa-chart-line text-terracotta text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Career Growth</h4>
+                        <p class="text-gray-700 text-sm">Opportunity to lead impactful initiatives and grow professionally in a dynamic environment.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-warm-beige">
+                        <i class="fas fa-handshake text-terracotta text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Networking</h4>
+                        <p class="text-gray-700 text-sm">Connect with students, faculty, alumni, and community partners across diverse sectors.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-warm-beige">
+                        <i class="fas fa-heart text-terracotta text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Meaningful Impact</h4>
+                        <p class="text-gray-700 text-sm">Make a real difference in rural and underserved communities through innovation.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-xl p-6 shadow-sm border border-warm-beige">
+                        <i class="fas fa-rocket text-terracotta text-2xl mb-3"></i>
+                        <h4 class="font-semibold text-gray-900 mb-2">Innovation Culture</h4>
+                        <p class="text-gray-700 text-sm">Work in an environment that values creativity, innovation, and collaborative problem-solving.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Application Section -->
+            <div class="card-rural rounded-3xl p-8 md:p-12 text-center bg-gradient-to-br from-terracotta to-terracotta-dark text-white border-4 border-terracotta-light fade-in">
+                <h2 class="text-3xl md:text-4xl font-bold mb-6 font-['Playfair_Display']">Ready to Join Our Team?</h2>
+                <p class="text-lg mb-8 opacity-90 max-w-2xl mx-auto">
+                    If you're passionate about rural innovation and ready to lead impactful initiatives, we'd love to hear from you.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="contact.html" class="bg-white text-terracotta px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                        Apply Now
+                    </a>
+                    <a href="about.html" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-colors">
+                        Learn More About KRITI
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-rural text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta-light mr-2"></i>
+                        KRITI Center
+                    </h3>
+                    <p class="text-gray-400">
+                        Kakatiya Center for Rural Innovations, Technology & Impact – Empowering communities through innovation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-terracotta-light transition-colors">About</a></li>
+                        <li><a href="program-head.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Program Head</a></li>
+                        <li><a href="initiatives.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Initiatives</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Contact</a></li>
+                        <li><a href="dashboard.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-university mr-2 text-terracotta-light"></i>Kakatiya University</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-terracotta-light"></i>Warangal, Telangana</li>
+                        <li><i class="fas fa-globe mr-2 text-terracotta-light"></i>India</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" target="_blank" rel="noopener" class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener" class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 KRITI - Kakatiya Center for Rural Innovations, Technology & Impact. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

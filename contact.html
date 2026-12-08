@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | KRITI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .contact-card {
+            background: linear-gradient(145deg, #ffffff 0%, #FEF9F3 100%);
+            border: 2px solid var(--warm-beige);
+            box-shadow: 0 8px 30px rgba(139, 111, 71, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(139, 111, 71, 0.25);
+            border-color: var(--terracotta);
+        }
+
+        .form-input {
+            transition: all 0.3s ease;
+            border: 2px solid var(--warm-beige);
+        }
+
+        .form-input:focus {
+            border-color: var(--terracotta);
+            box-shadow: 0 0 0 3px rgba(200, 90, 58, 0.1);
+        }
+
+        .btn-submit {
+            background: linear-gradient(135deg, var(--terracotta) 0%, var(--terracotta-light) 100%);
+            transition: all 0.3s ease;
+            box-shadow: 0 6px 20px rgba(200, 90, 58, 0.4);
+        }
+
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(200, 90, 58, 0.5);
+        }
+    </style>
+</head>
+
+<body class="bg-gradient-to-br from-cream to-warm-beige">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <!-- Navigation -->
+    <nav class="nav-rural sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="index.html"
+                        class="text-2xl font-bold text-dark-brown font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta mr-2"></i>
+                        <span class="text-terracotta">KRITI</span>
+                        <span class="text-earth-brown ml-1">Center</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="index.html" class="text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                        <a href="about.html" class="text-dark-brown hover:text-terracotta transition-colors">About</a>
+                        <a href="program-head.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                        <a href="initiatives.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                        <a href="contact.html"
+                            class="text-terracotta font-semibold border-b-2 border-terracotta pb-1">Contact</a>
+                        <a href="dashboard.html"
+                            class="text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                    </div>
+                </div>
+
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-dark-brown hover:text-terracotta transition-colors p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-4 space-y-1 bg-white border-t-2 border-warm-beige">
+                    <a href="index.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                    <a href="about.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">About</a>
+                    <a href="program-head.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                    <a href="initiatives.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Initiatives</a>
+                    <a href="contact.html" class="block px-3 py-2 text-terracotta font-semibold">Contact</a>
+                    <a href="dashboard.html"
+                        class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-24 md:pt-40 md:pb-32 relative">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1
+                class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-['Playfair_Display'] leading-tight fade-in">
+                Get in <span class="text-yellow-200">Touch</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed opacity-90 max-w-4xl mx-auto fade-in">
+                Have questions about our programs or want to get involved? We'd love to hear from you.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Contact Form -->
+                <div class="contact-card rounded-3xl p-8 md:p-12 fade-in">
+                    <h2 class="text-3xl md:text-4xl font-bold section-title mb-6 font-['Playfair_Display']">Send Us a
+                        Message</h2>
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        </div>
+
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email
+                                Address</label>
+                            <input type="email" id="email" name="email" required
+                                class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                        </div>
+
+                        <div>
+                            <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                            <select id="subject" name="subject" required
+                                class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary">
+                                <option value="">Select a subject</option>
+                                <option value="program-head">Program Head Position</option>
+                                <option value="partnership">Partnership Opportunity</option>
+                                <option value="student">Student Inquiry</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="6" required
+                                class="form-input w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit w-full px-8 py-4 rounded-lg font-semibold text-white">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="space-y-8">
+                    <div class="contact-card rounded-3xl p-8 fade-in">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 icon-rural rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-map-marker-alt text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Address</h3>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 ml-20">
+                            BITS Pilani, Hyderabad Campus<br>
+                            Hyderabad, Telangana<br>
+                            India
+                        </p>
+                    </div>
+
+                    <div class="contact-card rounded-3xl p-8 fade-in" style="transition-delay: 0.1s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 icon-rural rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-envelope text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Email</h3>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 ml-20">
+                            kriti.office@bits-pilani.ac.in
+                        </p>
+                    </div>
+
+                    <div class="contact-card rounded-3xl p-8 fade-in" style="transition-delay: 0.2s;">
+                        <div class="flex items-center mb-4">
+                            <div class="w-16 h-16 icon-rural rounded-2xl flex items-center justify-center mr-4">
+                                <i class="fas fa-phone text-white text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Phone</h3>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 ml-20">
+                            +91 (XXX) XXX-XXXX<br>
+                            Available Mon-Fri, 9 AM - 5 PM IST
+                        </p>
+                    </div>
+
+                    <div class="contact-card rounded-3xl p-8 bg-gradient-to-br from-cream to-warm-beige border-4 border-terracotta/30 fade-in"
+                        style="transition-delay: 0.3s;">
+                        <h3 class="text-xl font-bold text-dark-brown mb-4 font-['Playfair_Display']">Program Head
+                            Applications</h3>
+                        <p class="text-dark-brown mb-6 leading-relaxed">
+                            Interested in the Program Head position? Please use the contact form and select "Program
+                            Head Position" as the subject, or visit our dedicated page for more details.
+                        </p>
+                        <a href="program-head.html"
+                            class="inline-block btn-primary text-white px-6 py-3 rounded-lg font-semibold">
+                            View Position Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-rural text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta-light mr-2"></i>
+                        KRITI Center
+                    </h3>
+                    <p class="text-gray-400">
+                        KRITI Center for Rural Innovations, Technology & Impact at BITS Pilani, Hyderabad Campus –
+                        Empowering communities through innovation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Home</a></li>
+                        <li><a href="about.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">About</a></li>
+                        <li><a href="program-head.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Program Head</a>
+                        </li>
+                        <li><a href="initiatives.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Initiatives</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Contact</a></li>
+                        <li><a href="dashboard.html"
+                                class="text-gray-300 hover:text-terracotta-light transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-university mr-2 text-terracotta-light"></i>BITS Pilani, Hyderabad Campus
+                        </li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-terracotta-light"></i>Hyderabad, Telangana</li>
+                        <li><i class="fas fa-envelope mr-2 text-terracotta-light"></i>kriti.office@bits-pilani.ac.in
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" target="_blank" rel="noopener"
+                            class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener"
+                            class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 KRITI - Kakatiya Center for Rural Innovations, Technology & Impact. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

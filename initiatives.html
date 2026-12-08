@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Initiatives | KRITI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-gradient-to-br from-cream to-warm-beige">
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+    
+    <!-- Back to Top Button -->
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+    <!-- Navigation -->
+    <nav class="nav-rural sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-dark-brown font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta mr-2"></i>
+                        <span class="text-terracotta">KRITI</span>
+                        <span class="text-earth-brown ml-1">Center</span>
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-6">
+                        <a href="index.html" class="text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                        <a href="about.html" class="text-dark-brown hover:text-terracotta transition-colors">About</a>
+                        <a href="program-head.html" class="text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                        <a href="initiatives.html" class="text-terracotta font-semibold border-b-2 border-terracotta pb-1">Initiatives</a>
+                        <a href="contact.html" class="text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                        <a href="dashboard.html" class="text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                    </div>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-dark-brown hover:text-terracotta transition-colors p-2">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div id="mobile-menu" class="md:hidden hidden">
+                <div class="px-2 pt-2 pb-4 space-y-1 bg-white border-t-2 border-warm-beige">
+                    <a href="index.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Home</a>
+                    <a href="about.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">About</a>
+                    <a href="program-head.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Program Head</a>
+                    <a href="initiatives.html" class="block px-3 py-2 text-terracotta font-semibold">Initiatives</a>
+                    <a href="contact.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Contact</a>
+                    <a href="dashboard.html" class="block px-3 py-2 text-dark-brown hover:text-terracotta transition-colors">Dashboard</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient pt-32 pb-24 md:pt-40 md:pb-32 relative">
+        <div class="hero-pattern"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl font-bold text-white mb-6 font-['Playfair_Display'] leading-tight fade-in">
+                Our <span class="text-yellow-200">Initiatives</span>
+            </h1>
+            <p class="text-xl md:text-2xl text-white/90 mb-8 leading-relaxed opacity-90 max-w-4xl mx-auto fade-in">
+                High-impact programs that empower students, faculty, and alumni to innovate for rural and underserved communities.
+            </p>
+        </div>
+    </section>
+
+    <!-- Initiatives Grid -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-20 fade-in">
+                <h2 class="text-4xl md:text-5xl font-bold section-title mb-6 font-['Playfair_Display']">Active Programs</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Our initiatives span multiple domains, addressing critical challenges in rural communities through innovative technology solutions.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Initiative 1 -->
+                <div class="initiative-card rounded-3xl p-8 scale-in">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 icon-rural mx-auto">
+                        <i class="fas fa-seedling text-white text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark-brown mb-4 font-['Playfair_Display']">Smart Agriculture</h3>
+                    <p class="text-dark-brown mb-6 leading-relaxed">
+                        Developing IoT-based solutions for precision farming, crop monitoring, and sustainable agricultural practices to improve yields and reduce resource waste.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-terracotta/10 text-terracotta text-sm rounded-full font-semibold">IoT</span>
+                        <span class="px-3 py-1 bg-sage-green/10 text-sage-green text-sm rounded-full font-semibold">Sustainability</span>
+                    </div>
+                </div>
+                
+                <!-- Initiative 2 -->
+                <div class="initiative-card rounded-3xl p-8">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br from-blue-500 to-blue-600 text-white">
+                        <i class="fas fa-tint text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Water Management</h3>
+                    <p class="text-gray-600 mb-6">
+                        Creating innovative water purification systems, rainwater harvesting solutions, and smart water distribution networks for rural communities.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-sm rounded-full">Clean Water</span>
+                        <span class="px-3 py-1 bg-blue-100 text-blue-700 text-sm rounded-full">Technology</span>
+                    </div>
+                </div>
+                
+                <!-- Initiative 3 -->
+                <div class="initiative-card rounded-3xl p-8">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br from-yellow-500 to-yellow-600 text-white">
+                        <i class="fas fa-bolt text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Renewable Energy</h3>
+                    <p class="text-gray-600 mb-6">
+                        Implementing solar power solutions, micro-grid systems, and energy-efficient technologies to bring reliable electricity to remote areas.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-700 text-sm rounded-full">Solar</span>
+                        <span class="px-3 py-1 bg-yellow-100 text-yellow-700 text-sm rounded-full">Clean Energy</span>
+                    </div>
+                </div>
+                
+                <!-- Initiative 4 -->
+                <div class="initiative-card rounded-3xl p-8">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br from-purple-500 to-purple-600 text-white">
+                        <i class="fas fa-laptop-medical text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Telemedicine</h3>
+                    <p class="text-gray-600 mb-6">
+                        Developing telemedicine platforms and mobile health solutions to provide accessible healthcare services to rural populations.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-purple-100 text-purple-700 text-sm rounded-full">Healthcare</span>
+                        <span class="px-3 py-1 bg-purple-100 text-purple-700 text-sm rounded-full">Digital Health</span>
+                    </div>
+                </div>
+                
+                <!-- Initiative 5 -->
+                <div class="initiative-card rounded-3xl p-8">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br from-orange-500 to-orange-600 text-white">
+                        <i class="fas fa-graduation-cap text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Digital Education</h3>
+                    <p class="text-gray-600 mb-6">
+                        Creating e-learning platforms, digital literacy programs, and educational content delivery systems for rural schools and communities.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-orange-100 text-orange-700 text-sm rounded-full">Education</span>
+                        <span class="px-3 py-1 bg-orange-100 text-orange-700 text-sm rounded-full">Digital Literacy</span>
+                    </div>
+                </div>
+                
+                <!-- Initiative 6 -->
+                <div class="initiative-card rounded-3xl p-8">
+                    <div class="w-20 h-20 rounded-2xl flex items-center justify-center mb-6 bg-gradient-to-br from-red-500 to-red-600 text-white">
+                        <i class="fas fa-wifi text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-4">Connectivity Solutions</h3>
+                    <p class="text-gray-600 mb-6">
+                        Building affordable internet infrastructure, community Wi-Fi networks, and connectivity solutions to bridge the digital divide.
+                    </p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-red-100 text-red-700 text-sm rounded-full">Internet</span>
+                        <span class="px-3 py-1 bg-red-100 text-red-700 text-sm rounded-full">Connectivity</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="py-20 bg-gradient-to-br from-green-50 to-emerald-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold section-title mb-4">Our Impact</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Through our initiatives, we're creating lasting change in rural communities across the region.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+                    <div class="text-4xl font-bold text-primary mb-2">50+</div>
+                    <div class="text-gray-700 font-semibold mb-2">Active Projects</div>
+                    <p class="text-gray-600 text-sm">Ongoing initiatives across multiple domains</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+                    <div class="text-4xl font-bold text-primary mb-2">200+</div>
+                    <div class="text-gray-700 font-semibold mb-2">Students Engaged</div>
+                    <p class="text-gray-600 text-sm">Students actively participating in programs</p>
+                </div>
+                
+                <div class="bg-white rounded-2xl p-8 text-center shadow-lg">
+                    <div class="text-4xl font-bold text-primary mb-2">30+</div>
+                    <div class="text-gray-700 font-semibold mb-2">Rural Communities</div>
+                    <p class="text-gray-600 text-sm">Communities directly benefiting from our work</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 hero-gradient">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-3xl md:text-4xl font-bold text-white mb-6 font-['Outfit']">Want to Get Involved?</h2>
+            <p class="text-xl text-emerald-100 mb-10 max-w-3xl mx-auto opacity-90">
+                Join us in creating innovative solutions for rural communities. Whether you're a student, faculty member, or alumni, there's a place for you at KRITI.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="program-head.html" class="bg-white text-primary px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                    Join as Program Head
+                </a>
+                <a href="contact.html" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white/10 transition-colors">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-rural text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-['Playfair_Display'] flex items-center">
+                        <i class="fas fa-seedling text-terracotta-light mr-2"></i>
+                        KRITI Center
+                    </h3>
+                    <p class="text-gray-400">
+                        Kakatiya Center for Rural Innovations, Technology & Impact – Empowering communities through innovation.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Home</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-terracotta-light transition-colors">About</a></li>
+                        <li><a href="program-head.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Program Head</a></li>
+                        <li><a href="initiatives.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Initiatives</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Contact</a></li>
+                        <li><a href="dashboard.html" class="text-gray-300 hover:text-terracotta-light transition-colors">Dashboard</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><i class="fas fa-university mr-2 text-terracotta-light"></i>Kakatiya University</li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-terracotta-light"></i>Warangal, Telangana</li>
+                        <li><i class="fas fa-globe mr-2 text-terracotta-light"></i>India</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4 text-lg">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" target="_blank" rel="noopener" class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener" class="w-12 h-12 bg-terracotta/20 rounded-full flex items-center justify-center text-gray-300 hover:text-terracotta-light hover:bg-terracotta/30 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center text-gray-400">
+                <p>© 2024 KRITI - Kakatiya Center for Rural Innovations, Technology & Impact. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
